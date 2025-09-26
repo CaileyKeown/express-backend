@@ -1,0 +1,22 @@
+{
+  "name": "express-backend",
+  "version": "1.0.0",
+  "description": "backend song applications",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CaileyKeown/express-backend.git"
+  },
+  "author": "Cailey Keown",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CaileyKeown/express-backend/issues"
+  },
+  "homepage": "https://github.com/CaileyKeown/express-backend#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
